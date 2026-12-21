@@ -2,7 +2,7 @@
   <a href="https://natural.inc"><img src="banner.png" alt="Natural Intelligence" width="100%"></a>
 </p>
 
-### We build intelligence that works on instinct.
+### We build intelligence that works on instinct, so companies can afford to become self-driving.
 
 Natural Intelligence is a research engineering company building intelligence that works the way people do.
 
