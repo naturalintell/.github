@@ -19,6 +19,7 @@ Today's AI agents lean on System 2: step-by-step reasoning makes up [59% of the 
 #### Our work
 
 - [**Open Financial Data**](https://natural.inc/open-financial-data/): an open directory of financial datasets. 1,478 public data sources, each with its licence, a size estimate and tested Python fetch code. ([repository](https://github.com/naturalintell/open-financial-data))
+- [**InstinctBench**](https://natural.inc/instinctbench/): the largest open benchmark of System One models for finance. 1.4 million decisions of 92 kinds, each with an answer no model wrote. ([repository](https://github.com/naturalintell/instinctbench) · [dataset](https://huggingface.co/datasets/naturalinc/instinctbench))
 
 <p align="center">
   <a href="https://natural.inc">natural.inc</a> ·
