@@ -6,6 +6,18 @@
 
 Natural Intelligence is a research engineering company building intelligence that works the way people do.
 
+#### Our thesis
+
+Intelligence follows nature: agents will act on instinct, learn from experience and reason only when it counts.
+
+Today's AI agents lean on System 2: step-by-step reasoning makes up [59% of the tokens they write](https://openrouter.ai/state-of-ai/2026). People run mostly on System 1: automatic, quick and efficient.
+
+#### We are actively working on
+
+- Expanding the capabilities of System 1 models and agents
+- Understanding how LLMs learn and unlearn without leakage
+- Evaluating and automating operational work in finance and regulated industries, end to end
+
 #### Our work
 
 <table>
@@ -50,18 +62,6 @@ Natural Intelligence is a research engineering company building intelligence tha
 </td>
 </tr>
 </table>
-
-#### Our thesis
-
-Intelligence follows nature: agents will act on instinct, learn from experience and reason only when it counts.
-
-Today's AI agents lean on System 2: step-by-step reasoning makes up [59% of the tokens they write](https://openrouter.ai/state-of-ai/2026). People run mostly on System 1: automatic, quick and efficient.
-
-#### We are actively working on
-
-- Expanding the capabilities of System 1 models and agents
-- Understanding how LLMs learn and unlearn without leakage
-- Evaluating and automating operational work in finance and regulated industries, end to end
 
 <p align="center">
   <a href="https://natural.inc">natural.inc</a> ·
