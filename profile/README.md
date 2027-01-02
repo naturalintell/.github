@@ -22,6 +22,14 @@ Today's AI agents lean on System 2: step-by-step reasoning makes up [59% of the 
 
 <table>
 <tr>
+<td width="42%"><a href="https://natural.inc/eutopia/"><img src="https://natural.inc/eutopia/share.png" alt="Eutopia: the most efficient OS for an army of agents to hill climb. Peak memory with 30 Claude Code agents: Eutopia 1,863 MB, git worktrees 2,480 MB, Docker 2,872 MB." width="100%"></a></td>
+<td valign="middle">
+<h3><a href="https://natural.inc/eutopia/">Eutopia</a></h3>
+<p>The most efficient OS for an army of agents to hill climb. Give it a goal and leave it overnight: 30 Claude Code agents take 25% less memory than with git worktrees, and every step can be undone. Very early, and open to contributions.</p>
+<p><a href="https://natural.inc/eutopia/"><b>See how it works</b></a> · <a href="https://github.com/naturalintell/eutopia">GitHub</a> · <a href="https://github.com/naturalintell/eutopia/releases">Download</a></p>
+</td>
+</tr>
+<tr>
 <td width="42%"><a href="https://natural.inc/open-financial-data/"><img src="https://natural.inc/open-financial-data/share.png" alt="Open Financial Data: the largest open financial dataset. 1,478 public sources, 50 countries, 288.9 TB of raw data." width="100%"></a></td>
 <td valign="middle">
 <h3><a href="https://natural.inc/open-financial-data/">Open Financial Data</a></h3>
