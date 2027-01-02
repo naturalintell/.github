@@ -25,7 +25,7 @@ Today's AI agents lean on System 2: step-by-step reasoning makes up [59% of the 
 <td width="42%"><a href="https://natural.inc/eutopia/"><img src="https://natural.inc/eutopia/share.png" alt="Eutopia: the most efficient OS for an army of agents to hill climb. Peak memory with 30 agents: Eutopia 1,863 MB, git worktrees 2,480 MB, Docker 2,872 MB." width="100%"></a></td>
 <td valign="middle">
 <h3><a href="https://natural.inc/eutopia/">Eutopia</a></h3>
-<p>The most efficient OS for an army of agents to hill climb. Run 30 agents from one screen, with 25% less memory and 7% more tasks per hour than git worktrees. Works with every agent that runs on Linux. Very early, and open to contributions.</p>
+<p>The most efficient OS for an army of agents to hill climb. Run an army of agents from one screen, with 25% less memory and 7% more tasks per hour than git worktrees. Every agent has a world of its own, any command can be undone, and after a crash the army picks up where it stopped. Very early, and open to contributions.</p>
 <p><a href="https://natural.inc/eutopia/"><b>See how it works</b></a> · <a href="https://github.com/naturalintell/eutopia">GitHub</a> · <a href="https://github.com/naturalintell/eutopia/releases">Download</a></p>
 </td>
 </tr>
